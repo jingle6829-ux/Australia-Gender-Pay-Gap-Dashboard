@@ -52,7 +52,7 @@ Make sure you have **Python** installed on your computer.
     ```bash
     python Australia-Gender-Pay-Gap-Dashboard.py
 6. **Open the Dashboard:**
-Copy the local URL displayed in your terminal (usually http://127.0.0.1:8050/) and paste it into your web browser.
+Copy the local URL displayed in your terminal (eg. http://127.0.0.1:8050/) and paste it into your web browser.
 
 <!-- <details id=2 open>
 <summary><h2>Data Source</h2></summary>
